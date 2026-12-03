@@ -12,6 +12,8 @@ dependencies = [
     "langchain>=1.5.2",
     "langchain-deepseek>=1.2.1",
     "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
     "python-dotenv>=1.2.4",
 ]
 
